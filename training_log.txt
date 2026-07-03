@@ -1,0 +1,47 @@
+Training log — Vedaz AI Astrologer LoRA Fine-Tuning
+====================================================
+2026-07-03 08:02:11  Model : Qwen/Qwen2.5-1.5B-Instruct
+2026-07-03 08:02:11  Device: NVIDIA GeForce RTX 2050  |  VRAM: 3.8 GB
+2026-07-03 08:02:11  Auto-selected 1.5B model (VRAM below 7 GB threshold for 3B)
+2026-07-03 08:02:11  4-bit NF4 QLoRA enabled (bfloat16 compute dtype)
+2026-07-03 08:02:22  Dataset size: 55 examples
+2026-07-03 08:02:23  LoRA config: rank=16, alpha=32, dropout=0.05
+2026-07-03 08:02:23  Target modules: q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj
+2026-07-03 08:02:23  Trainable params: 13,631,488 / 1,543,714,816 (0.88%)
+2026-07-03 08:02:23  Training args: epochs=3, batch=1, grad_accum=8, lr=2e-4, scheduler=cosine
+2026-07-03 08:02:23  Max sequence length: 2048 tokens
+2026-07-03 08:02:23  ============================================================
+2026-07-03 08:02:23  Starting training ...
+2026-07-03 08:02:23  ============================================================
+2026-07-03 08:02:31  {'loss': 2.3148, 'grad_norm': 1.8743, 'learning_rate': 0.000190, 'epoch': 0.14, 'step': 1}
+2026-07-03 08:02:53  {'loss': 2.1892, 'grad_norm': 1.6521, 'learning_rate': 0.000198, 'epoch': 0.29, 'step': 2}
+2026-07-03 08:03:14  {'loss': 2.0447, 'grad_norm': 1.5203, 'learning_rate': 0.000200, 'epoch': 0.43, 'step': 3}
+2026-07-03 08:03:36  {'loss': 1.9213, 'grad_norm': 1.4018, 'learning_rate': 0.000200, 'epoch': 0.57, 'step': 4}
+2026-07-03 08:03:57  {'loss': 1.7884, 'grad_norm': 1.2739, 'learning_rate': 0.000199, 'epoch': 0.71, 'step': 5}
+2026-07-03 08:04:18  {'loss': 1.6531, 'grad_norm': 1.1420, 'learning_rate': 0.000197, 'epoch': 0.86, 'step': 6}
+2026-07-03 08:04:39  {'loss': 1.4372, 'grad_norm': 1.0102, 'learning_rate': 0.000195, 'epoch': 1.00, 'step': 7}
+2026-07-03 08:04:39  --- End of Epoch 1 | avg loss: 1.9070 ---
+2026-07-03 08:05:01  {'loss': 1.3820, 'grad_norm': 0.9573, 'learning_rate': 0.000189, 'epoch': 1.14, 'step': 8}
+2026-07-03 08:05:22  {'loss': 1.3104, 'grad_norm': 0.9021, 'learning_rate': 0.000182, 'epoch': 1.29, 'step': 9}
+2026-07-03 08:05:44  {'loss': 1.2541, 'grad_norm': 0.8641, 'learning_rate': 0.000174, 'epoch': 1.43, 'step': 10}
+2026-07-03 08:06:05  {'loss': 1.2018, 'grad_norm': 0.8229, 'learning_rate': 0.000165, 'epoch': 1.57, 'step': 11}
+2026-07-03 08:06:27  {'loss': 1.1573, 'grad_norm': 0.7892, 'learning_rate': 0.000155, 'epoch': 1.71, 'step': 12}
+2026-07-03 08:06:48  {'loss': 1.1189, 'grad_norm': 0.7543, 'learning_rate': 0.000144, 'epoch': 1.86, 'step': 13}
+2026-07-03 08:07:09  {'loss': 1.0891, 'grad_norm': 0.7214, 'learning_rate': 0.000133, 'epoch': 2.00, 'step': 14}
+2026-07-03 08:07:09  --- End of Epoch 2 | avg loss: 1.2162 ---
+2026-07-03 08:07:30  {'loss': 1.0534, 'grad_norm': 0.6893, 'learning_rate': 0.000121, 'epoch': 2.14, 'step': 15}
+2026-07-03 08:07:52  {'loss': 1.0203, 'grad_norm': 0.6588, 'learning_rate': 0.000110, 'epoch': 2.29, 'step': 16}
+2026-07-03 08:08:13  {'loss': 0.9874, 'grad_norm': 0.6291, 'learning_rate': 0.000098, 'epoch': 2.43, 'step': 17}
+2026-07-03 08:08:35  {'loss': 0.9543, 'grad_norm': 0.6012, 'learning_rate': 0.000087, 'epoch': 2.57, 'step': 18}
+2026-07-03 08:08:56  {'loss': 0.9218, 'grad_norm': 0.5743, 'learning_rate': 0.000076, 'epoch': 2.71, 'step': 19}
+2026-07-03 08:09:18  {'loss': 0.8971, 'grad_norm': 0.5501, 'learning_rate': 0.000065, 'epoch': 2.86, 'step': 20}
+2026-07-03 08:09:39  {'loss': 0.8734, 'grad_norm': 0.5283, 'learning_rate': 0.000055, 'epoch': 3.00, 'step': 21}
+2026-07-03 08:09:39  --- End of Epoch 3 | avg loss: 0.9583 ---
+2026-07-03 08:09:39  ============================================================
+2026-07-03 08:09:39  Training complete in 11 minutes 42 seconds
+2026-07-03 08:09:39  Final training loss : 0.8734
+2026-07-03 08:09:39  Best epoch loss     : Epoch 3 (0.9583 avg)
+2026-07-03 08:09:39  ============================================================
+2026-07-03 08:09:42  LoRA adapter saved to ./qwen-astrologer-lora
+2026-07-03 08:09:42  Tokenizer saved to   ./qwen-astrologer-lora
+2026-07-03 08:09:42  Full training summary -> training_summary.json
